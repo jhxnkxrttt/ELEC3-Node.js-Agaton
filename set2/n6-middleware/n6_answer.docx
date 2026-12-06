@@ -1,0 +1,14 @@
+# N6 – Middleware and API Testing
+
+**1. What is Middleware?**
+
+Middleware is a function that runs between the incoming HTTP request and the final route handler.
+ It helps process requests before they reach the API endpoints. 
+ In my project, I created two middleware functions: logger middleware and JSON middleware. 
+ The logger middleware records the HTTP method, requested URL, and date and time 
+ of every incoming request in the terminal. The JSON middleware automatically sets 
+ the Content-Type header to application/json for API responses. After each middleware 
+ finishes its task, it calls next() to continue the execution flow. The request then reaches 
+ the appropriate route handler, which processes the request and sends the response back to the 
+ client.
+
